@@ -166,9 +166,7 @@ The project is intended for academic research, quantitative finance education, a
 
 ---
 
-**Author:** YOUR NAME
-
-**Field:** Quantitative Finance
+**Author:** Vaness Subiantoro
 
 **Institution:** Institut Teknologi Sepuluh Nopember (ITS)
 
